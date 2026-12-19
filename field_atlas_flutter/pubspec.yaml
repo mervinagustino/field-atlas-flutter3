@@ -21,8 +21,7 @@ dev_dependencies:
 dependency_overrides:
   bluetooth_serial_android:
     path: packages/bluetooth_serial_android
-    dependencies:
-  material_ui: ^1.0.0
+  
 
 flutter:
   uses-material-design: true
